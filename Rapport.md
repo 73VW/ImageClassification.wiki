@@ -1,1 +1,2 @@
-Welcome to the ImageClassification wiki!
+ # Introduction
+Durant le deuxième semestre du cours de *traitement d'image* qui est donnée par *François Tièche*. Nous avons décidé de réaliser un classifier d'image sur les plaques d'immatriculation suisse. L'objectif final de ce projet serai de pouvoir différencier des plaques Suisse à des plaques étrangère. Pour cela nous avons le choix entre plusieurs technologie qui nous permette de faire du **machine learning** comme par exemple [TensorFlow](https://www.tensorflow.org) ou [Caffe2](https://caffe2.ai).
